@@ -19,7 +19,7 @@ Para proporcionarte información sobre medicamentos, la app conecta con la API d
 
 ---
 
-## 2. Uso de la Información
+## 2. Uso de la Información 
 
 La información recopilada se utiliza exclusivamente para:
 
