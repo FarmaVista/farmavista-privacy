@@ -60,3 +60,14 @@ Podemos actualizar nuestra Política de Privacidad de vez en cuando. Te recomend
 Si tienes alguna pregunta o sugerencia sobre nuestra Política de Privacidad, no dudes en contactarnos:
 
 📧 farmavistapp@gmail.com
+
+## 9. Tus Derechos (RGPD)
+
+Si resides en la Unión Europea, tienes derecho a acceder, rectificar, solicitar la supresión,
+limitar el tratamiento u oponerte al uso de tus datos personales. Como FarmaVista no requiere
+registro ni almacena datos personales en servidores propios, puedes ejercer estos derechos:
+
+- **Sobre el ID de publicidad**: elimínalo o restablécelo directamente desde tu dispositivo en
+  *Configuración → Google → Anuncios*.
+- **Para cualquier otra solicitud**: escríbenos a farmavistapp@gmail.com y atenderemos tu petición
+  en el plazo legal correspondiente.
