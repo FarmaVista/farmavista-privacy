@@ -72,7 +72,7 @@ registro ni almacena datos personales en servidores propios, puedes ejercer esto
 - **Para cualquier otra solicitud**: escríbenos a farmavistapp@gmail.com y atenderemos tu petición
   en el plazo legal correspondiente.
 
-  **Sobre la naturaleza de estos datos:** aunque FarmaVista es responsable del tratamiento de estos
+**Sobre la naturaleza de estos datos:** aunque FarmaVista es responsable del tratamiento de estos
 datos, la información recogida (actividad de uso, ID de publicidad) no se almacena de forma
 identificativa — no está vinculada a tu nombre, email ni ninguna otra información que permita
 identificarte directamente, sino a un identificador de dispositivo anónimo y reseteable en
