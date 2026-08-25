@@ -1,10 +1,8 @@
 # Política de Privacidad de FarmaVista
 
-**Última actualización:** 10 de mayo de 2026
+*Última actualización: 25 de agosto de 2026*
 
 En FarmaVista, la privacidad de nuestros usuarios es una prioridad. Esta Política de Privacidad describe cómo recopilamos, usamos y protegemos tu información cuando utilizas nuestra aplicación móvil.
-
----
 
 ## 1. Información que Recopilamos
 
@@ -12,31 +10,29 @@ En FarmaVista, la privacidad de nuestros usuarios es una prioridad. Esta Políti
 FarmaVista requiere acceso a la cámara de tu dispositivo únicamente para la funcionalidad de escaneo de códigos de barras de medicamentos. Las imágenes capturadas se procesan localmente en el dispositivo para identificar el código y no se almacenan ni se envían a nuestros servidores.
 
 **Datos de Uso y Analíticas**
-Utilizamos herramientas de terceros (como Firebase Analytics) para recopilar información anónima sobre cómo se utiliza la aplicación (ej. secciones más visitadas, errores técnicos). Esto nos ayuda a mejorar la experiencia del usuario.
+Utilizamos herramientas de terceros (como Firebase Analytics) para recopilar información anónima sobre cómo se utiliza la aplicación (ej. búsquedas realizadas, secciones más visitadas, errores técnicos). Esto nos ayuda a mejorar la experiencia del usuario.
+
+**Publicidad**
+FarmaVista muestra anuncios (banner y anuncios a pantalla completa) a través de Google AdMob, que ayudan a mantener la app gratuita. Para ello, AdMob puede recopilar el identificador de publicidad de tu dispositivo y datos de interacción con los anuncios (impresiones, clics), conforme a la [Política de Privacidad de Google](https://policies.google.com/privacy). Puedes limitar la personalización de anuncios desde los ajustes de tu dispositivo Android en *Configuración → Google → Anuncios*.
 
 **Consultas Externas**
 Para proporcionarte información sobre medicamentos, la app conecta con la API de CIMA (AEMPS). No enviamos datos personales a este servicio, solo el código o nombre del medicamento consultado.
 
----
-
-## 2. Uso de la Información 
+## 2. Uso de la Información
 
 La información recopilada se utiliza exclusivamente para:
 
 - Permitir el funcionamiento técnico de la aplicación (escaneo y búsqueda).
 - Mejorar y optimizar el rendimiento de la app.
-- Mostrar anuncios o banners promocionales gestionados a través de Firebase Remote Config.
-
----
+- Mostrar y medir el rendimiento de los anuncios que financian la app, a través de Google AdMob.
 
 ## 3. Servicios de Terceros
 
 Nuestra aplicación utiliza servicios de terceros que pueden recopilar información utilizada para identificarte:
 
 - Google Play Services
-- Firebase (Analytics y Remote Config)
-
----
+- Firebase (Analytics)
+- Google AdMob
 
 ## 4. Permisos del Dispositivo
 
@@ -45,27 +41,19 @@ Para funcionar correctamente, FarmaVista puede solicitar los siguientes permisos
 | Permiso | Motivo |
 |---|---|
 | Cámara | Para escanear códigos de barras de medicamentos |
-| Internet | Para consultar la base de datos de medicamentos y cargar prospectos |
-
----
+| Internet | Para consultar la base de datos de medicamentos, cargar prospectos y mostrar anuncios |
 
 ## 5. Seguridad
 
 Valoramos tu confianza al proporcionarnos acceso a ciertas funciones de tu dispositivo. Por ello, nos esforzamos en utilizar medios comercialmente aceptables para protegerlo. Sin embargo, recuerda que ningún método de transmisión por Internet o almacenamiento electrónico es 100% seguro.
 
----
-
 ## 6. Enlaces a Otros Sitios
 
 La aplicación puede contener enlaces a sitios externos (como los prospectos oficiales en formato PDF o web). Si haces clic en un enlace de un tercero, serás dirigido a ese sitio. Te recomendamos revisar la política de privacidad de dichos sitios.
 
----
-
 ## 7. Cambios en esta Política de Privacidad
 
 Podemos actualizar nuestra Política de Privacidad de vez en cuando. Te recomendamos revisar esta página periódicamente para ver si hay cambios.
-
----
 
 ## 8. Contacto
 
